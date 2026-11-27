@@ -58,7 +58,10 @@ fun CodaApp() {
                 Spacer(Modifier.height(8.dp))
                 LazyColumn(verticalArrangement = Arrangement.spacedBy(8.dp)) {
                     items(platforms) { platform ->
-                        ElevatedCard(Modifier.fillMaxWidth(), onClick = { }) {
+                        ElevatedCard(
+                            onClick = { selected = platform },
+                            modifier = Modifier.fillMaxWidth()
+                        ) {
                             Row(Modifier.padding(16.dp), verticalAlignment = Alignment.CenterVertically) {
                                 Text(platform, modifier = Modifier.weight(1f))
                                 Text("›")
