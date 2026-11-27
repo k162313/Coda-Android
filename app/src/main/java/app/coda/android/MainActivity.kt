@@ -169,14 +169,14 @@ private fun DiscoverScreen(padding: PaddingValues, trackCount: Int, onImport: ()
     Column(Modifier.fillMaxSize().padding(padding).padding(20.dp), verticalArrangement = Arrangement.spacedBy(16.dp)) {
         Text("好的音乐，没有围墙", style = MaterialTheme.typography.headlineMedium)
         Text("你的音乐，集中管理。", color = MaterialTheme.colorScheme.onSurfaceVariant)
-        ElevatedCard(Modifier.fillMaxWidth(), onClick = onImport) {
+        ElevatedCard(onClick = onImport, modifier = Modifier.fillMaxWidth()) {
             Column(Modifier.padding(20.dp), verticalArrangement = Arrangement.spacedBy(8.dp)) {
                 Text("导入本地音乐", style = MaterialTheme.typography.titleLarge)
                 Text("从手机或云盘选择音频文件，立即建立个人曲库。")
                 Text("选择音频  ›", color = MaterialTheme.colorScheme.primary)
             }
         }
-        ElevatedCard(Modifier.fillMaxWidth(), onClick = onOpenLibrary) {
+        ElevatedCard(onClick = onOpenLibrary, modifier = Modifier.fillMaxWidth()) {
             Column(Modifier.padding(20.dp), verticalArrangement = Arrangement.spacedBy(8.dp)) {
                 Text("我的音乐库", style = MaterialTheme.typography.titleLarge)
                 Text("$trackCount 首已导入歌曲")
